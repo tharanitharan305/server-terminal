@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terminal Server</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/xterm/5.3.0/css/xterm.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="terminal-body">
+  <div class="topbar">
+    <div class="topbar-left">
+      <span class="brand">Terminal Server</span>
+      <span id="status-indicator" class="status-indicator status-connecting">
+        <span class="status-dot"></span>
+        <span class="status-text">Connecting...</span>
+      </span>
+    </div>
+    <div class="topbar-right">
+      <span id="username-display" class="username-display"></span>
+      <button id="logout-button" class="logout-button">Logout</button>
+    </div>
+  </div>
+
+  <div id="terminal-container"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xterm/5.3.0/xterm.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xterm/5.3.0/addon-fit/addon-fit.min.js"></script>
+  <script src="terminal.js"></script>
+</body>
+</html>
