@@ -24,13 +24,13 @@ const term = new Terminal({
   }
 });
 
-const fitAddon = new FitAddon.FitAddon();
-term.loadAddon(fitAddon);
+// const fitAddon = new FitAddon.FitAddon();
+// term.loadAddon(fitAddon);
 term.open(terminalContainer);
-fitAddon.fit();
+// fitAddon.fit();
 
 window.addEventListener('resize', () => {
-  fitAddon.fit();
+  // fitAddon.fit();
   sendResize();
 });
 
@@ -55,19 +55,22 @@ function connect() {
   setStatus('connecting', 'Connecting...');
 
   const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-  const wsUrl = `${protocol}//${window.location.host}/terminal`;
+  const wsUrl = `${protocol}//${window.location.host}`;
+  console.log(wsUrl);
 
   socket = new WebSocket(wsUrl);
 
-  socket.addEventListener('open', () => {
-    setStatus('connected', 'Connected');
-    reconnectAttempts = 0;
-    term.focus();
-    fitAddon.fit();
-    sendResize();
-  });
+socket.addEventListener('open', () => {
+  console.log('WS OPEN');
+
+  setStatus('connected', 'Connected');
+  reconnectAttempts = 0;
+  term.focus();
+  sendResize();
+});
 
   socket.addEventListener('message', (event) => {
+    console.log('WS MESSAGE', event.data);
     let msg;
     try {
       msg = JSON.parse(event.data);
@@ -82,14 +85,17 @@ function connect() {
     }
   });
 
-  socket.addEventListener('close', () => {
-    setStatus('disconnected', 'Disconnected');
-    scheduleReconnect();
-  });
+socket.addEventListener('close', (event) => {
+  console.log('WS CLOSED', event.code, event.reason);
 
-  socket.addEventListener('error', () => {
-    setStatus('disconnected', 'Connection error');
-  });
+  setStatus('disconnected', 'Disconnected');
+  scheduleReconnect();
+});
+
+socket.addEventListener('error', (err) => {
+  console.log('WS ERROR', err);
+  setStatus('disconnected', 'Connection error');
+});
 }
 
 function scheduleReconnect() {
@@ -118,13 +124,13 @@ async function loadProfile() {
   try {
     const response = await fetch('/profile', { credentials: 'include' });
     if (!response.ok) {
-      window.location.href = '/login.html';
+      window.location.href = '/terminal/login.html';
       return;
     }
     const data = await response.json();
     usernameDisplay.textContent = `${data.username} (${data.role})`;
   } catch (err) {
-    window.location.href = '/login.html';
+    window.location.href = '/terminal/login.html';
   }
 }
 
@@ -134,7 +140,7 @@ logoutButton.addEventListener('click', async () => {
   } catch (err) {
     // ignore network errors on logout
   } finally {
-    window.location.href = '/login.html';
+    window.location.href = '/terminal/login.html';
   }
 });
 

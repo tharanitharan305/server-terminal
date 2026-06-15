@@ -18,22 +18,22 @@ const PORT = process.env.PORT || 4000;
 const CORS_ORIGIN = process.env.CORS_ORIGIN || true;
 
 const app = express();
-
+app.set('trust proxy', 1);
 // --- Security middleware ---
-app.use(
-  helmet({
-    contentSecurityPolicy: {
-      directives: {
-        defaultSrc: ["'self'"],
-        scriptSrc: ["'self'"],
-        styleSrc: ["'self'", "'unsafe-inline'"],
-        connectSrc: ["'self'", 'wss:', 'ws:'],
-        imgSrc: ["'self'", 'data:'],
-        fontSrc: ["'self'"]
-      }
-    }
-  })
-);
+// app.use(
+//   helmet({
+//     contentSecurityPolicy: {
+//       directives: {
+//         defaultSrc: ["'self'"],
+//         scriptSrc: ["'self'"],
+//         styleSrc: ["'self'", "'unsafe-inline'"],
+//         connectSrc: ["'self'", 'wss:', 'ws:'],
+//         imgSrc: ["'self'", 'data:'],
+//         fontSrc: ["'self'"]
+//       }
+//     }
+//   })
+// );
 
 app.use(
   cors({

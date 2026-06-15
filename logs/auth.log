@@ -1,1 +1,82 @@
 {"timestamp":"2026-06-13T11:21:44.240Z","event":"login","username":"admin","ip":"::1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T03:42:41.237Z","event":"login","username":"admin","ip":"::1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T03:53:33.723Z","event":"login","username":"admin","ip":"::1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T03:57:29.116Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 24575)"}
+{"timestamp":"2026-06-15T04:00:43.393Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 24987)"}
+{"timestamp":"2026-06-15T04:02:40.769Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 24987)"}
+{"timestamp":"2026-06-15T04:04:18.828Z","event":"login","username":"admin","ip":"::1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T04:04:18.932Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 7716)"}
+{"timestamp":"2026-06-15T04:19:48.945Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 7716)"}
+{"timestamp":"2026-06-15T04:19:50.919Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 14310)"}
+{"timestamp":"2026-06-15T04:33:40.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 20059)"}
+{"timestamp":"2026-06-15T04:34:15.036Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T04:36:44.921Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 23003)"}
+{"timestamp":"2026-06-15T04:37:31.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 23238)"}
+{"timestamp":"2026-06-15T04:37:42.349Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T04:37:44.745Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T04:40:03.921Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 23865)"}
+{"timestamp":"2026-06-15T04:44:22.743Z","event":"login","username":"unknown","ip":"::ffff:127.0.0.1","success":false,"message":"Missing credentials"}
+{"timestamp":"2026-06-15T04:45:36.323Z","event":"login","username":"unknown","ip":"::ffff:127.0.0.1","success":false,"message":"Missing credentials"}
+{"timestamp":"2026-06-15T04:51:55.054Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T04:54:21.489Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T04:55:03.935Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 23865)"}
+{"timestamp":"2026-06-15T04:55:05.919Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 28653)"}
+{"timestamp":"2026-06-15T04:57:08.925Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 28900)"}
+{"timestamp":"2026-06-15T04:59:58.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 29170)"}
+{"timestamp":"2026-06-15T05:00:25.325Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:00:28.161Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:01:47.802Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:01:47.805Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:01:50.614Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:04:28.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 29546)"}
+{"timestamp":"2026-06-15T05:06:16.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 29793)"}
+{"timestamp":"2026-06-15T05:09:29.991Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:09:30.921Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 30277)"}
+{"timestamp":"2026-06-15T05:10:57.923Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 30500)"}
+{"timestamp":"2026-06-15T05:12:17.197Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:12:19.362Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:12:36.308Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:15:25.922Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 30792)"}
+{"timestamp":"2026-06-15T05:15:31.822Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:15:34.098Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:18:27.922Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 30792)"}
+{"timestamp":"2026-06-15T05:18:27.935Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 31245)"}
+{"timestamp":"2026-06-15T05:24:47.487Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:24:50.498Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:37:08.446Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:37:19.851Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:40:46.781Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:43:53.875Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:44:01.054Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:46:49.415Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:46:52.214Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:47:12.479Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:47:15.735Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T05:51:52.051Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T05:51:55.900Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:02:58.910Z","event":"login","username":"admin","ip":"::1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:07:27.126Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 34613)"}
+{"timestamp":"2026-06-15T06:08:01.857Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 34858)"}
+{"timestamp":"2026-06-15T06:08:01.858Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 34613)"}
+{"timestamp":"2026-06-15T06:09:14.698Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 35416)"}
+{"timestamp":"2026-06-15T06:09:26.979Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 35416)"}
+{"timestamp":"2026-06-15T06:09:27.021Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 35564)"}
+{"timestamp":"2026-06-15T06:10:41.158Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:28:46.912Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 35564)"}
+{"timestamp":"2026-06-15T06:28:46.953Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 37229)"}
+{"timestamp":"2026-06-15T06:40:34.007Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 41115)"}
+{"timestamp":"2026-06-15T06:40:37.557Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 41115)"}
+{"timestamp":"2026-06-15T06:40:37.603Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 41271)"}
+{"timestamp":"2026-06-15T06:41:25.923Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 42205)"}
+{"timestamp":"2026-06-15T06:42:43.062Z","event":"terminal_session_end","username":"admin","ip":"::1","success":true,"message":"PTY killed (pid 42205)"}
+{"timestamp":"2026-06-15T06:42:43.116Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 43958)"}
+{"timestamp":"2026-06-15T06:44:59.668Z","event":"login","username":"admin","ip":"::ffff:127.0.0.1","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:44:59.715Z","event":"terminal_session_start","username":"admin","ip":"::ffff:127.0.0.1","success":true,"message":"PTY spawned (pid 44945)"}
+{"timestamp":"2026-06-15T06:50:22.429Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:54:34.922Z","event":"terminal_session_start","username":"admin","ip":"::ffff:127.0.0.1","success":true,"message":"PTY spawned (pid 45776)"}
+{"timestamp":"2026-06-15T06:54:34.924Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 45780)"}
+{"timestamp":"2026-06-15T06:54:42.922Z","event":"terminal_session_start","username":"admin","ip":"::ffff:127.0.0.1","success":true,"message":"PTY spawned (pid 46102)"}
+{"timestamp":"2026-06-15T06:54:42.925Z","event":"terminal_session_start","username":"admin","ip":"::1","success":true,"message":"PTY spawned (pid 46106)"}
+{"timestamp":"2026-06-15T06:55:04.934Z","event":"logout","username":"unknown","ip":"49.206.119.143","success":true,"message":"User logged out"}
+{"timestamp":"2026-06-15T06:55:20.492Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}
+{"timestamp":"2026-06-15T06:57:43.080Z","event":"login","username":"admin","ip":"49.206.119.143","success":true,"message":"Login successful"}

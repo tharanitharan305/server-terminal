@@ -25,6 +25,7 @@ function getClientIp(req) {
  */
 function setupTerminalWebSocket(wss) {
   wss.on('connection', (ws, request, user) => {
+    console.log('SPAWNING PTY');
     const ip = getClientIp(request);
 
     // Spawn a new pty process running bash for this user session
@@ -35,7 +36,7 @@ function setupTerminalWebSocket(wss) {
       cwd: process.env.HOME || '/root',
       env: process.env
     });
-
+    console.log('PTY PID:', ptyProcess.pid);
     logAuth({
       event: 'terminal_session_start',
       username: user.username,
@@ -45,9 +46,9 @@ function setupTerminalWebSocket(wss) {
     });
 
     let lastActivity = Date.now();
-
-    // Forward output from the pty to the browser
     ptyProcess.onData((data) => {
+      console.log('PTY OUTPUT:', JSON.stringify(data));
+
       if (ws.readyState === ws.OPEN) {
         ws.send(JSON.stringify({ type: 'output', data }));
       }
@@ -114,6 +115,7 @@ function setupTerminalWebSocket(wss) {
 
     // Clean shutdown when the browser disconnects
     ws.on('close', () => {
+      console.log('WS CLOSED BY SERVER');
       clearInterval(inactivityInterval);
       try {
         ptyProcess.kill();
@@ -144,7 +146,10 @@ function setupTerminalWebSocket(wss) {
  * Handles the HTTP -> WebSocket upgrade request.
  * Verifies the JWT (from cookie) before allowing the connection.
  */
+
 function handleUpgrade(request, socket, head, wss) {
+
+  console.log('WS Upgrade Request:', request.url);
   const { pathname } = url.parse(request.url);
 
   if (pathname !== '/terminal') {
@@ -154,16 +159,20 @@ function handleUpgrade(request, socket, head, wss) {
 
   const cookies = cookie.parse(request.headers.cookie || '');
   const token = cookies.token;
+  console.log('COOKIE TOKEN:', token ? 'FOUND' : 'MISSING');
 
   const user = token ? verifyTokenString(token) : null;
+
+  console.log('WS USER:', user);
 
   if (!user) {
     socket.write('HTTP/1.1 401 Unauthorized\r\n\r\n');
     socket.destroy();
     return;
   }
-
+  console.log('UPGRADE SUCCESS');
   wss.handleUpgrade(request, socket, head, (ws) => {
+    console.log('WS CONNECTED', user.username);
     wss.emit('connection', ws, request, user);
   });
 }
